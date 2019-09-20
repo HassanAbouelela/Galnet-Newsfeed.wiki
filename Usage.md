@@ -31,6 +31,3 @@ Options:\
 --before: Counts the amount of articles before a given date. Format: YYYY-MM-DD\
 --after: Counts the amount of articles after a given date. Format: YYYY-MM-DD\
 If both the --after & --before tags are given, the search is limited to the dates between both options.
-
-## Contact
-To get help, report an issue, or propose an idea, head to the [issues section](https://github.com/Scaleios/Galnet-Newsfeed/issues) on the [github page](https://github.com/Scaleios/Galnet-Newsfeed/).
